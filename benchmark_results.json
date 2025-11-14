@@ -1,0 +1,102 @@
+{
+    "RUST": {
+        "CREATE": {
+            "latency_ms": 15.980243682861328,
+            "exec_ms": 15.982600001734681,
+            "memory_mb": 0.0390625,
+            "status": 303
+        },
+        "READ": {
+            "latency_ms": 3.228902816772461,
+            "exec_ms": 3.229999987524934,
+            "memory_mb": 0.0234375,
+            "status": 200
+        },
+        "UPDATE": {
+            "latency_ms": 9.44828987121582,
+            "exec_ms": 9.44879998860415,
+            "memory_mb": 0.01171875,
+            "status": 303
+        },
+        "DELETE": {
+            "latency_ms": 10.202407836914062,
+            "exec_ms": 10.203300000284798,
+            "memory_mb": 0.05078125,
+            "status": 303
+        },
+        "BULK_CREATE": {
+            "latency_ms": 110486.09852790833,
+            "exec_ms": 110485.90119999426,
+            "memory_mb": 7.71875,
+            "status": null
+        },
+        "BULK_READ": {
+            "latency_ms": 48.57063293457031,
+            "exec_ms": 48.57139999512583,
+            "memory_mb": 1.0859375,
+            "status": 200
+        },
+        "BULK_UPDATE": {
+            "latency_ms": 138553.97725105286,
+            "exec_ms": 138551.73029999423,
+            "memory_mb": 0,
+            "status": null
+        },
+        "BULK_DELETE": {
+            "latency_ms": 106666.12792015076,
+            "exec_ms": 106656.71000001021,
+            "memory_mb": 0,
+            "status": null
+        }
+    },
+    "FLASK": {
+        "CREATE": {
+            "latency_ms": 42.75155067443848,
+            "exec_ms": 42.74809999333229,
+            "memory_mb": 12.703125,
+            "status": 302
+        },
+        "READ": {
+            "latency_ms": 36.18812561035156,
+            "exec_ms": 36.18559999449644,
+            "memory_mb": 0,
+            "status": 200
+        },
+        "UPDATE": {
+            "latency_ms": 37.57500648498535,
+            "exec_ms": 37.573000008706,
+            "memory_mb": 6.89453125,
+            "status": 302
+        },
+        "DELETE": {
+            "latency_ms": 34.627437591552734,
+            "exec_ms": 34.62510000099428,
+            "memory_mb": 0,
+            "status": 302
+        },
+        "BULK_CREATE": {
+            "latency_ms": 290236.4327907562,
+            "exec_ms": 290219.0652999998,
+            "memory_mb": 0,
+            "status": null
+        },
+        "BULK_READ": {
+            "latency_ms": 86.54975891113281,
+            "exec_ms": 86.54910000041127,
+            "memory_mb": 0,
+            "status": 200
+        },
+        "BULK_UPDATE": {
+            "latency_ms": 299451.287984848,
+            "exec_ms": 299446.02520001354,
+            "memory_mb": 0,
+            "status": null
+        },
+        "BULK_DELETE": {
+            "latency_ms": 239960.86883544922,
+            "exec_ms": 239957.63580000494,
+            "memory_mb": 0,
+            "status": null
+        }
+    }
+}
